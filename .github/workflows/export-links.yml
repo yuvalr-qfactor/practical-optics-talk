@@ -1,7 +1,8 @@
 name: Link exports
 
 # When a new PowerPoint or HTML export is pushed to exports/, add the section
-# links and commit the linked copies to the repository root.
+# links, commit the linked copies to the repository root and, on main, publish
+# them on GitHub Pages (the HTML deck as the site's start page).
 on:
   push:
     paths:
@@ -39,3 +40,30 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Update linked exports from ${GITHUB_SHA::7}"
           git push
+      - name: Assemble the site
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p _site
+          cp Practical_Optics_for_Physicists_links.html _site/index.html
+          cp Practical_Optics_for_Physicists_links.pptx _site/Practical_Optics_for_Physicists.pptx
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: _site
+
+  pages:
+    if: github.ref == 'refs/heads/main'
+    needs: link
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

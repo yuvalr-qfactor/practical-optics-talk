@@ -23,10 +23,20 @@ The Slides viewer cannot jump between slides, so the exported copies get the lin
 The script reads the section starts from the "k / n" labels, so reordering or adding
 slides needs no change to it.
 
+## Live copies for viewers
+
+On every update of `main` the Action publishes the linked copies on GitHub Pages:
+
+- deck: https://yuvalr-qfactor.github.io/practical-optics-talk/
+- PowerPoint: https://yuvalr-qfactor.github.io/practical-optics-talk/Practical_Optics_for_Physicists.pptx
+
+Add `#N` to the deck address to open slide N (e.g. `…/practical-optics-talk/#38`).
+Pages must be enabled once: Settings › Pages › Source: **GitHub Actions**.
+
 ## Updating
 
 1. Export the deck as PowerPoint and HTML, and replace the two files in `exports/`.
-2. Push. The **Link exports** Action runs the script and commits the linked copies.
+2. Push to `main`. The **Link exports** Action runs the script, commits the linked copies and republishes the site (about a minute).
 
 To run it locally:
 
