@@ -1,15 +1,37 @@
 # Practical Optics for Physicists — talk
 
-Source of the slide deck "Practical Optics for Physicists", moved here from the
-Claude artifact where it was built in Cowork:
-https://claude.ai/artifact/M4XQJJfBg4W4vTU64U256z (artifact version 1796640958-13f9).
+Slide deck "Practical Optics for Physicists"
+([artifact](https://claude.ai/artifact/M4XQJJfBg4W4vTU64U256z)), 67 slides in nine parts.
 
-- `deck/project/deck.json` — slide order, sections, fonts
-- `deck/project/slides/*.html` — one file per slide (66 slides, 10 sections)
+| Path | What |
+|---|---|
+| `deck/project/` | Deck source from the artifact: `deck.json` (order, sections) and one HTML file per slide |
+| `exports/` | Raw exports from the Slides viewer (Share › Export: PowerPoint and HTML), one `.pptx` and one `.html` |
+| `Practical_Optics_for_Physicists_links.pptx` / `.html` | The same exports with section links added (written by the Action) |
+| `tools/talk_export_links.py` | Adds the links |
+| `tools/test_talk_export_links.py` | Checks the script on synthetic exports built from `deck/` |
 
-Sections: title/plan · rays & ideal lenses · aberrations · diffraction & image
-quality · Gaussian beams · fibres · lenses in practice · reading a design ·
-measuring · wrap-up.
+## Section links
 
-Edits made here can be published back to the artifact with the artifacts tools
-(publish_files, mode "patch", paths unchanged).
+The Slides viewer cannot jump between slides, so the exported copies get the links:
+
+- the nine rows of the Plan slide go to the first slide of each part;
+- on each section header slide, the rows for the other parts go to those parts;
+- the "k / n" label at the top right of every slide goes back to its section header
+  (to the Plan for the cover and the Plan).
+
+The script reads the section starts from the "k / n" labels, so reordering or adding
+slides needs no change to it.
+
+## Updating
+
+1. Export the deck as PowerPoint and HTML, and replace the two files in `exports/`.
+2. Push. The **Link exports** Action runs the script and commits the linked copies.
+
+To run it locally:
+
+```bash
+pip install python-pptx
+python tools/talk_export_links.py exports/<file>.pptx Practical_Optics_for_Physicists_links.pptx
+python tools/talk_export_links.py exports/<file>.html Practical_Optics_for_Physicists_links.html
+```

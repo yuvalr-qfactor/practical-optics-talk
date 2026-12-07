@@ -1,0 +1,41 @@
+name: Link exports
+
+# When a new PowerPoint or HTML export is pushed to exports/, add the section
+# links and commit the linked copies to the repository root.
+on:
+  push:
+    paths:
+      - "exports/**"
+      - "tools/**"
+      - ".github/workflows/export-links.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install python-pptx==1.0.2
+      - name: Test the link script
+        run: python tools/test_talk_export_links.py
+      - name: Link the exports
+        run: |
+          shopt -s nullglob
+          for f in exports/*.pptx exports/*.html; do
+            ext="${f##*.}"
+            python tools/talk_export_links.py "$f" "Practical_Optics_for_Physicists_links.$ext"
+          done
+      - name: Commit linked copies
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Practical_Optics_for_Physicists_links.* || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Update linked exports from ${GITHUB_SHA::7}"
+          git push
