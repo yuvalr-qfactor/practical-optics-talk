@@ -1,0 +1,19 @@
+<section id="marechal" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Diffraction and image quality</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">Maréchal: RMS error predicts Strehl</h2>
+</div>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<img src="/_blob/158f14397ec9ba0516457a7152e7d936" alt="Strehl ratio versus RMS wavefront error: the Maréchal formula and an exact calculation agree well above Strehl 0.5; 0.071 waves gives Strehl about 0.8" style="width:1000px;height:600px;object-fit:contain;border-radius:12px">
+<div style="flex:1;display:flex;flex-direction:column;gap:28px">
+<p style="font-family:'Source Serif 4', Georgia, serif;font-size:64px;font-weight:600;color:#2B6CB0">S ≈ exp[−(2πσ)²]</p>
+<p style="font-size:32px;line-height:1.4;color:#4A5562">σ is the RMS error in waves. Reliable while S stays above about 0.5.</p>
+<p style="font-size:32px;line-height:1.4;color:#15202B"><b>σ = λ/14 ≈ 0.071 λ ↔ S ≈ 0.8</b>, the classic “diffraction limited” line.</p>
+<p style="font-size:32px;line-height:1.4;color:#4A5562">The shape of the error barely matters, only its RMS.</p>
+</div>
+</div>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">Exact curve: numerical focal-spot calculation for the same aberration mix as the previous slide</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">4 / 9</p>
+<aside>The Maréchal approximation links the wavefront to the Strehl: S is approximately exp of minus (2 pi sigma) squared, with sigma the RMS in waves. The blue line is the formula, the orange dashed line a full numerical calculation; they agree well down to Strehl of about 0.5. Two things to take away. First, the rule lambda over 14 RMS gives Strehl 0.8, which is where the usual requirement comes from. Second, for small errors only the RMS matters, not the shape, which is why we can add up errors from different sources in a budget.</aside>
+</section>

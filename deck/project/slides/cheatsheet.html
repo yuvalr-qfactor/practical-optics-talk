@@ -1,0 +1,35 @@
+<section id="cheatsheet" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Wrap-up</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">Cheat sheet</h2>
+</div>
+<div style="display:flex;gap:32px"><div style="flex:1"><table style="font-size:28px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:40%;text-align:left">Gaussian beams</th><th style="width:60%;text-align:left"></th></tr>
+<tr><td>Rayleigh range</td><td>z<sub>R</sub> = πw₀²/λ</td></tr>
+<tr><td>Beam radius</td><td>w(z) = w₀√(1 + z²/z<sub>R</sub>²)</td></tr>
+<tr><td>Divergence</td><td>θ = λ/(πw₀)</td></tr>
+<tr><td>Collimate or focus</td><td>w = λf/(πw₀)</td></tr>
+<tr><td>Farthest waist</td><td>s′ = f + f²/(2z<sub>R</sub>)</td></tr>
+<tr><td>Clear aperture</td><td>≥ πw (99.3 %)</td></tr>
+</table></div><div style="flex:1"><table style="font-size:28px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:40%;text-align:left">Imaging and lenses</th><th style="width:60%;text-align:left"></th></tr>
+<tr><td>Thin lens</td><td>1/s + 1/s′ = 1/f</td></tr>
+<tr><td>Two lenses</td><td>1/f = 1/f₁ + 1/f₂ − d/(f₁f₂)</td></tr>
+<tr><td>Airy radius</td><td>0.61 λ/NA = 1.22 λN</td></tr>
+<tr><td>Depth of focus</td><td>±2λN² (λ/4 defocus)</td></tr>
+<tr><td>Spherical aberration</td><td>∝ D⁴/f³</td></tr>
+<tr><td>Achromat</td><td>φ₁/V₁ + φ₂/V₂ = 0</td></tr>
+</table></div><div style="flex:1"><table style="font-size:28px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:40%;text-align:left">Quality</th><th style="width:60%;text-align:left"></th></tr>
+<tr><td>Diffraction limit</td><td>σ ≤ λ/14 = 0.071 λ</td></tr>
+<tr><td>Strehl (Maréchal)</td><td>S ≈ exp[−(2πσ)²]</td></tr>
+<tr><td>Rayleigh criterion</td><td>P-V ≤ λ/4</td></tr>
+<tr><td>MTF cut-off</td><td>1/(λN) = 2NA/λ</td></tr>
+<tr><td>Ray error</td><td>ε ∝ ∂W/∂ρ</td></tr>
+<tr><td>Zernike RMS</td><td>σ² = Σ cⱼ² (orthonormal)</td></tr>
+</table></div></div>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">N = f-number = f/D · NA ≈ 1/(2N) for small angles · σ = RMS wavefront error in waves</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">4 / 7</p>
+<aside>A one-page summary of the formulas used in the talk, grouped as Gaussian beams, imaging and lenses, and quality measures. N is the f-number, the focal length divided by the beam or aperture diameter, and for small angles the numerical aperture is one over twice N. Sigma is the RMS wavefront error in waves. The Maréchal formula for Strehl is accurate for errors below about a tenth of a wave.</aside>
+</section>

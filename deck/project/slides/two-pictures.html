@@ -1,0 +1,20 @@
+<section id="two-pictures" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Gaussian beams</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">Two pictures of the same light</h2>
+</div>
+<table style="font-size:30px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:22%;text-align:left"></th><th style="width:39%;text-align:left">Imaging (ray optics)</th><th style="width:39%;text-align:left">Gaussian beam</th></tr>
+<tr><td><b>The object</b></td><td>A point; each point maps to a point</td><td>A waist of radius w₀</td></tr>
+<tr><td><b>Law at a lens</b></td><td>1/s + 1/s′ = 1/f</td><td>Same, plus a term in z<sub>R</sub> (next slides)</td></tr>
+<tr><td><b>Magnification</b></td><td>m = s′/s</td><td>m = 1/√[(1 − s/f)² + (z<sub>R</sub>/f)²]</td></tr>
+<tr><td><b>Source at the focal point</b></td><td>Perfectly collimated, image at infinity</td><td>A new waist, one focal length after the lens</td></tr>
+<tr><td><b>Smallest spot</b></td><td>Set by NA: Airy radius 0.61 λ/NA</td><td>Set by the beam size on the lens: w₀′ = λf/(πw)</td></tr>
+<tr><td><b>Spot profile</b></td><td>Airy pattern with rings</td><td>Gaussian, no rings (if nothing clips it)</td></tr>
+<tr><td><b>They agree when</b></td><td>—</td><td>z<sub>R</sub> ≪ |s − f|: the waist is far from the focal point</td></tr>
+</table><p style="font-size:30px;line-height:1.4;color:#15202B">Rule of thumb: <b>images</b> for cameras, LEDs and anything with many modes; <b>beams</b> for a single-mode laser or fibre.</p>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">Sources: Saleh &amp; Teich ch. 3; Siegman chs. 16–17; Self, Appl. Opt. 22, 658 (1983)</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">2 / 6</p>
+<aside>We carry two models of light and rarely say which one we are using. In the imaging picture an object is a set of points, a lens maps each point to a point according to the thin-lens equation, and the best possible spot is the Airy pattern whose size depends only on wavelength and numerical aperture. In the Gaussian-beam picture the object is not a point but a waist with a finite size and a finite Rayleigh range. A lens transforms one waist into another, and the law has an extra term containing the Rayleigh range. The two pictures give the same answer when the Rayleigh range is small compared with the distance between the waist and the focal point, and they disagree most when the waist sits near the focal point, which is exactly the case of collimating a fibre or a diode. The rule of thumb: use imaging for extended and multimode sources, and beams for single-mode lasers and fibres. The standard references are chapter 3 of Saleh and Teich, chapters 16 and 17 of Siegman, and Self's 1983 paper for the lens law.</aside>
+</section>

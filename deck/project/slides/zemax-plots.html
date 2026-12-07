@@ -1,0 +1,21 @@
+<section id="zemax-plots" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Reading a design</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">The plots in a lens-design report</h2>
+</div>
+<table style="font-size:28px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:21%;text-align:left">Plot</th><th style="width:41%;text-align:left">What it shows</th><th style="width:38%;text-align:left">Read it for</th></tr>
+<tr><td><b>Spot diagram</b></td><td>Where traced rays land on the image plane</td><td>Blur size against the Airy disc; shape names the aberration</td></tr>
+<tr><td><b>Ray fan</b></td><td>Transverse ray error against position in the pupil</td><td>Which aberration, from the curve shape</td></tr>
+<tr><td><b>OPD fan</b></td><td>Wavefront error along two cuts of the pupil, in waves</td><td>Peak-to-valley below λ/4: near the diffraction limit</td></tr>
+<tr><td><b>Wavefront map</b></td><td>W over the whole pupil; Zernike coefficients</td><td>RMS against 0.071 λ</td></tr>
+<tr><td><b>PSF</b></td><td>Diffraction image of a point (FFT or Huygens)</td><td>Strehl ratio; rings and halo</td></tr>
+<tr><td><b>MTF</b></td><td>Contrast against spatial frequency</td><td>Resolution; distance from the diffraction-limit curve</td></tr>
+<tr><td><b>Field curvature, distortion</b></td><td>Best focus and magnification error across the field</td><td>Flat field? Per cent distortion</td></tr>
+<tr><td><b>Seidel diagram</b></td><td>Aberration contributed by each surface</td><td>Which element is responsible</td></tr>
+</table>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">Names as in Ansys Zemax OpticStudio (Analyze tab); other programs use the same plots · Geary, Introduction to Lens Design with Practical Zemax Examples</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">2 / 6</p>
+<aside>A lens-design report, whether from Zemax OpticStudio, Code V or a vendor's datasheet, contains the same handful of plots. They fall into two families. Ray-based plots, the spot diagram and the ray fan, trace geometric rays and show where they land; they are intuitive and tell you which aberration dominates, but they know nothing about diffraction. Wave-based plots, the OPD fan, the wavefront map, the point-spread function and the MTF, are built from the optical path difference and include diffraction; they are the ones that matter when the system is anywhere near the diffraction limit. Field curvature and distortion plots describe how focus and magnification change across the field. The Seidel diagram is a bar chart of each surface's contribution to each primary aberration, which tells the designer where the problem comes from. The next three slides show how to read the fans, then all the main plots for a real lens. Geary's book teaches lens design through exactly these Zemax plots.</aside>
+</section>

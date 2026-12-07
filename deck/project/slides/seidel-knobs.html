@@ -1,0 +1,29 @@
+<section id="seidel-knobs" data-transition="fade" style="display:flex; flex-direction:column; gap:24px; padding:88px 96px 124px; background:#f6f4ef">
+  <div style="display:flex; flex-direction:column; gap:10px">
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#2b6cb0">Aberrations</p>
+    <h2 style="font-family:'Source Serif 4', Georgia, serif; font-size:56px; font-weight:600; line-height:1.1; color:#15202b">What controls each aberration</h2>
+  </div>
+  <table style="font-family:Inter, Arial, sans-serif; font-size:28px; color:#15202b">
+    <tr style="background:#e4e0d6"><th style="width:18%">Aberration</th><th style="width:20%">Wavefront term</th><th style="width:26%">You see</th><th style="width:36%">What reduces it</th></tr>
+    <tr><td>Spherical</td><td>ρ⁴</td><td>Halo on axis, focus depends on zone</td><td>Smaller aperture, lens orientation, splitting, doublet, asphere</td></tr>
+    <tr><td>Coma</td><td>H ρ³ cos θ</td><td>Comet flare off axis; also from tilt or decentre</td><td>Lens shape, stop position, symmetry, alignment</td></tr>
+    <tr><td>Astigmatism</td><td>H² ρ² cos² θ</td><td>Line foci at two depths off axis</td><td>Stop position, separated elements; avoid tilted plates</td></tr>
+    <tr><td>Field curvature</td><td>H² ρ²</td><td>Sharp centre or sharp edge, not both</td><td>Negative element near the image; curved detector</td></tr>
+    <tr><td>Distortion</td><td>H³ ρ cos θ</td><td>Barrel or pincushion; no blur</td><td>Symmetry about the stop; calibrate it out</td></tr>
+    <tr><td>Axial colour</td><td>ρ², varies with λ</td><td>Focus depends on wavelength</td><td>Achromats and dispersion management; reflective elements</td></tr>
+  </table>
+  <div style="display:flex; flex-direction:row; gap:28px">
+    <div style="display:flex; flex-direction:row; gap:20px; align-items:center; flex:1; padding:22px 28px; background:#fbfaf7; border:1px solid #ddd8cc; border-radius:16px">
+      <x-icon name="Search" style="width:44px; height:44px; color:#2b6cb0"></x-icon>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#15202b"><b>On axis, one wavelength, good alignment:</b> only spherical aberration survives. That is the laser-beam case.</p>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:20px; align-items:center; flex:1; padding:22px 28px; background:#fbfaf7; border:1px solid #ddd8cc; border-radius:16px">
+      <x-icon name="Warning" style="width:44px; height:44px; color:#d9822b"></x-icon>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#15202b"><b>Misalignment breaks the symmetry:</b> coma and astigmatism on axis mean something is tilted or decentred.</p>
+    </div>
+  </div>
+  <p style="position:absolute; bottom:44px; left:96px; width:1728px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.2; color:#5f6875">Kingslake &amp; Johnson, Lens Design Fundamentals; Sasián, Introduction to Aberrations in Optical Imaging Systems (Cambridge, 2013)</p>
+  <div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">11 / 13</p>
+<aside>This table connects each aberration to what you see and to what you can do about it. Spherical aberration is reduced by using less aperture, by orienting or shaping the lens so both surfaces share the bending, by splitting one lens into two, or by a doublet or an asphere. Coma depends on lens shape and on where the aperture stop sits, and it cancels in a system that is symmetric about the stop; in the lab it most often appears because a lens is tilted or off centre. Astigmatism and field curvature are the field aberrations that separate a camera lens from a laser lens; field curvature in particular depends only on the powers and refractive indices of the elements, so it is corrected with a negative element near the image. Distortion is removed by symmetry or simply calibrated out. Axial colour is the subject of the next slide. Two diagnostic rules follow. For a laser beam on axis at one wavelength in a well-aligned system, the only aberration left is spherical. So if you see coma or astigmatism on axis, the cause is misalignment or a stressed or tilted element, not the design. Kingslake and Johnson, and Sasián, are the references for how designers use these knobs.</aside>
+</section>

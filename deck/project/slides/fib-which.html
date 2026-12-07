@@ -1,0 +1,23 @@
+<section id="fib-which" data-transition="fade" style="display:flex; flex-direction:column; gap:24px; padding:88px 96px 124px; background:#f6f4ef">
+  <div style="display:flex; flex-direction:column; gap:10px">
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:#2b6cb0">Fibres</p>
+    <h2 style="font-family:'Source Serif 4', Georgia, serif; font-size:56px; font-weight:600; line-height:1.1; color:#15202b">Which number to use, and when</h2>
+  </div>
+  <table style="font-family:Inter, Arial, sans-serif; font-size:28px; color:#15202b">
+    <tr style="background:#e4e0d6"><th style="width:36%">Task</th><th style="width:22%">Use</th><th style="width:42%">Rule</th></tr>
+    <tr><td>Check the fibre at your λ</td><td>core and NA</td><td>cutoff λc = 2πa·NA/2.405 &lt; λ</td></tr>
+    <tr><td>Collimate the output</td><td>MFD at your λ</td><td>w = λf/(πw₀), w₀ = MFD/2</td></tr>
+    <tr><td>Size the lens for the output</td><td>MFD, not NA</td><td>NAlens ≥ λ/MFD for 99.3 %</td></tr>
+    <tr><td>Couple a laser in</td><td>MFD</td><td>waist = MFD/2 at the face</td></tr>
+    <tr><td>Estimate alignment losses</td><td>MFD</td><td>offset in w₀, tilt in θ₀, focus in zR</td></tr>
+    <tr><td>Splice or connect two fibres</td><td>MFD of both</td><td>(2w₁w₂/(w₁² + w₂²))²</td></tr>
+    <tr><td>Change the wavelength</td><td>MFD and cutoff</td><td>MFD grows with λ; recheck cutoff</td></tr>
+  </table>
+  <div style="display:flex; flex-direction:row; gap:20px; align-items:center; padding:20px 28px; background:#fbfaf7; border:2px solid #d9822b; border-radius:16px">
+    <p style="font-family:Inter, Arial, sans-serif; font-size:30px; line-height:1.4; color:#15202b"><b>Rule of thumb:</b> core and NA tell you whether the fibre is single-mode at your wavelength; every beam calculation uses the MFD at that wavelength.</p>
+  </div>
+  <p style="position:absolute; bottom:44px; left:96px; width:1728px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.2; color:#5f6875">MFD = 2w₀ at 1/e² intensity, quoted at one λ · a single-mode NA is a limit, not a beam size · PM fibres alike</p>
+  <div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">6 / 6</p>
+<aside>A summary of the chapter as a decision table. The NA has one job: with the core radius it tells you the cutoff wavelength, and so whether the fibre is single-mode where you want to use it. Everything that involves the beam, collimating it, choosing the lens, coupling a laser in, estimating what a misalignment costs, joining two fibres, uses the mode field diameter at the wavelength you work at, and the Gaussian formulas. The datasheet NA is at most a sanity check, a limit beyond which almost no light goes; it is not the beam size, and a lens matched to it clips a few percent. When two fibres are spliced or mated, what matters is how well their mode field diameters match: a mismatch of 20 percent still passes 97 percent, so fibres from different makers usually connect well even when their NAs are quoted differently. When the wavelength changes, look up or compute the mode field diameter again, and check that you are still above the cutoff. Polarisation-maintaining fibres follow the same rules.</aside>
+</section>

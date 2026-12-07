@@ -1,0 +1,31 @@
+<section id="zernike-origin" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Diffraction and image quality</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">Where Zernike polynomials come from</h2>
+</div>
+<div style="display:flex;gap:48px;align-items:center;flex:1">
+<div style="flex:1;display:flex;flex-direction:column;gap:16px">
+<img src="/_blob/ad2665e691e30a6caa5d8f50ed21238c" alt="Four formulas: drum modes J_m times e to the i m theta; the Zernike eigen-equation with eigenvalue minus n times n plus 2; the radial polynomial as a Jacobi polynomial; and the Fourier-Bessel transform of R_n^m giving J_n+1 of v over v" style="width:780px;height:382px;object-fit:contain">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0">Top to bottom</p>
+<p style="font-size:28px;color:#15202B">1 · Drum modes of a disk: the cylindrical harmonics</p>
+<p style="font-size:28px;color:#15202B">2 · Zernikes: the polynomial eigenmodes of the disk</p>
+<p style="font-size:28px;color:#15202B">3 · Their radial parts are Jacobi polynomials</p>
+<p style="font-size:28px;color:#15202B">4 · Each term focuses to a Bessel ring pattern (n = 0: Airy)</p>
+</div>
+<img src="/_blob/11e2c39d36f80df69e0d65b769692c8b" alt="Zernike pyramid: wavefront maps for radial orders n equals 0 to 4, with m from minus n to n; negative m are sine terms" style="width:830px;height:664px;object-fit:contain">
+</div>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">Pyramid: n = 0…4, negative m = sin terms · identities checked numerically</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">6 / 9</p>
+<aside>Big picture: the pupil is a disk, so the natural coordinates are polar, rho from 0 at the centre to 1 at the rim, and theta around. Any good set of functions on a disk then splits into an angular part, cos m theta or sin m theta (m = how many times the pattern repeats around the pupil), times a radial part that depends on rho only. The four lines show which radial parts you get, and why.
+
+Line 1, the drum. Solve the wave (Helmholtz) equation, Laplacian of u = minus k squared u, on a disk. Separating variables gives u = J_m(k rho) e^(i m theta): a Bessel function of order m times an angular harmonic. These are the cylindrical harmonics, the vibration modes of a drum skin. They are complete and orthogonal, but they are not polynomials, and the rim value has to be imposed as a boundary condition.
+
+Line 2, the Zernike equation. Change the operator slightly: Laplacian minus (r·grad) squared minus 2 r·grad. In polar form it is (1 − rho²) d²/drho² + (1/rho − 3 rho) d/drho + (1/rho²) d²/dtheta². The factor (1 − rho²) vanishes at the rim, so no boundary condition is needed, and the only well-behaved eigenfunctions are polynomials: Z_n^m, with eigenvalue −n(n+2). Because the operator is self-adjoint on the disk with weight 1, its eigenfunctions are orthogonal over the pupil, which is why sigma² = sum of c_j². The eigenvalue depends only on n, so all m in a row of the pyramid share it. An equivalent definition (Bhatia and Wolf, 1954): the Zernikes are the unique polynomials in x and y that are orthogonal over the unit disk and keep their form when the pupil is rotated.
+
+Line 3, Jacobi polynomials. The radial part R_n^m is rho^m (so it is smooth at the centre) times a classical Jacobi polynomial P with parameters (m, 0), evaluated at 1 − 2 rho². The order of that polynomial, (n − m)/2, is how many times R crosses zero between centre and rim. This is also how R is computed stably in software.
+
+Line 4, back to Bessel at the focus. The focal field is the Fourier transform of the pupil field. In polar coordinates that becomes a Hankel (Fourier–Bessel) transform, and for a Zernike radial polynomial it has a closed form: J_(n+1)(v)/v, times the same angular factor. Here v = 2 pi NA r / lambda is the normalised radius in the focal plane. So for small aberrations, each Zernike term adds a Bessel-ring pattern with m-fold symmetry to the spot. For n = 0 this is J_1(v)/v, exactly the Airy pattern; its first zero at v = 3.83 is the 0.61 lambda/NA from the Airy slide. So the Bessel functions of the drum come back in the focal plane.
+
+Pyramid on the right: rows are n = 0 to 4, columns run from m = −n to +n; negative m are the sine versions (rotated copies). Piston (0,0), tilts (1,±1), defocus (2,0), astigmatism (2,±2), coma (3,±1), trefoil (3,±3), spherical (4,0).</aside>
+</section>

@@ -1,0 +1,132 @@
+{
+  "v": 4,
+  "attachments": {},
+  "createdOnFiles": {
+    "at": "2026-11-09T19:10:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    },
+    "source-serif-4": {
+      "family": "Source Serif 4",
+      "href": "https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400..700&display=swap"
+    }
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "roadmap",
+    "e4a1a439",
+    "pupil-field",
+    "pupil-positions",
+    "fourf",
+    "two-lens",
+    "two-lens-sa",
+    "tele-sa",
+    "sec-aberrations",
+    "wavefront",
+    "seidel",
+    "seidel-spherical",
+    "sph-orient",
+    "singlet-limit",
+    "seidel-coma",
+    "seidel-astig",
+    "seidel-fieldcurv",
+    "seidel-distortion",
+    "seidel-knobs",
+    "chromatic",
+    "achro-ots",
+    "6b6d2a04",
+    "airy",
+    "strehl",
+    "marechal",
+    "zernike",
+    "zernike-origin",
+    "mtf",
+    "mtf-psf",
+    "diff-limited",
+    "3f51fc86",
+    "two-pictures",
+    "gauss-beam",
+    "gauss-lens",
+    "gauss-recipes",
+    "gauss-trunc",
+    "fib-sec",
+    "fib-two",
+    "fib-na",
+    "fib-sm",
+    "fib-bpm",
+    "fib-which",
+    "sec-lenses",
+    "collimate",
+    "orientation",
+    "lens-choice",
+    "handling",
+    "mounting",
+    "sec-design",
+    "zemax-plots",
+    "fans",
+    "dash",
+    "dash-same",
+    "zemax-check",
+    "sec-measuring",
+    "meas-wavefront",
+    "shear-plate",
+    "meas-psf",
+    "meas-mtf",
+    "sec-wrapup",
+    "example",
+    "takeaways",
+    "cheatsheet",
+    "questions",
+    "refs-1",
+    "refs-2"
+  ],
+  "sections": {
+    "s0": {
+      "description": "Title and plan.",
+      "start": "cover"
+    },
+    "s1": {
+      "description": "Rays and ideal lenses: stop, pupil and field, chief and marginal rays, special pupil positions, the 4f system with a Fourier-plane stop, two lenses combined, and a telephoto pair that cancels spherical aberration.",
+      "start": "e4a1a439"
+    },
+    "s2": {
+      "description": "Aberrations: wavefront error, the five Seidel terms one per slide with the effect of lens orientation on spherical aberration and the f-number limit of a singlet, what controls each, chromatic aberration, and a catalogue lens pair that focuses 780 and 1064 nm together.",
+      "start": "sec-aberrations"
+    },
+    "s3": {
+      "description": "Diffraction and image quality: the Airy spot, Strehl ratio, Maréchal, Zernike terms, MTF and its relation to the PSF.",
+      "start": "6b6d2a04"
+    },
+    "s4": {
+      "description": "Gaussian beams: ray imaging versus beam propagation, what a lens does to a waist, recipes and truncation.",
+      "start": "3f51fc86"
+    },
+    "s5": {
+      "description": "Lenses in practice: singlet or doublet, orientation, a decision table, handling and mounting.",
+      "start": "sec-lenses"
+    },
+    "s6": {
+      "description": "Reading a design: the plots in a report, ray and OPD fans, one lens in several views, and what to check.",
+      "start": "sec-design"
+    },
+    "s7": {
+      "description": "Measuring: wavefront, shear plate, PSF and MTF on the bench.",
+      "start": "sec-measuring"
+    },
+    "s8": {
+      "description": "Worked example, takeaways, cheat sheet and references.",
+      "start": "sec-wrapup"
+    },
+    "s9": {
+      "description": "Fibres: numerical aperture and mode field diameter of single-mode fibres, a simulation of coupling a mismatched spot, and which number to use for what.",
+      "start": "fib-sec"
+    }
+  },
+  "title": "Practical Optics for Physicists"
+}

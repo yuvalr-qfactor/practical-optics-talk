@@ -1,0 +1,20 @@
+<section id="lens-choice" data-transition="fade" style="background:#F6F4EF;color:#15202B;font-family:Inter, Arial, sans-serif;padding:88px 96px 124px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-size:28px;font-weight:600;color:#2B6CB0;letter-spacing:2px;text-transform:uppercase">Lenses in practice</p>
+<h2 style="font-family:'Source Serif 4', Georgia, serif;font-size:56px;font-weight:600;line-height:1.1;color:#15202B">Picking a lens: a short decision table</h2>
+</div>
+<table style="font-size:30px;color:#15202B;font-family:Inter, Arial, sans-serif">
+<tr style="background:#E4E0D6"><th style="width:33%;text-align:left">Situation</th><th style="width:32%;text-align:left">Use</th><th style="width:35%;text-align:left">Why</th></tr>
+<tr><td>One wavelength, slower than f/10</td><td>Plano-convex singlet</td><td>Already diffraction limited on axis</td></tr>
+<tr><td>f/10 to f/4, or two wavelengths</td><td>Cemented achromat</td><td>Spherical aberration and colour corrected</td></tr>
+<tr><td>Faster than f/4, single wavelength</td><td>Asphere, or air-spaced doublet</td><td>Removes spherical aberration at high NA</td></tr>
+<tr><td>Fibre collimation, w up to a few mm</td><td>Moulded asphere or fibre collimator package</td><td>Short f, NA matched to the fibre</td></tr>
+<tr><td>Off-axis field (imaging)</td><td>Multi-element lens or objective</td><td>Coma, astigmatism and field curvature</td></tr>
+<tr><td>High power or UV</td><td>Fused-silica singlet, air-spaced</td><td>No cement; low absorption</td></tr>
+<tr><td>Very broadband</td><td>Mirrors (off-axis parabola)</td><td>No chromatic aberration</td></tr>
+</table><p style="font-size:30px;line-height:1.4;color:#15202B">Then check: <b>coating band</b>, <b>clear aperture ≥ πw</b>, <b>design conjugates</b>, and the vendor’s Zemax file at your wavelength.</p>
+<p style="position:absolute;left:96px;bottom:44px;width:1728px;font-size:28px;line-height:1.2;color:#5F6875">f-number thresholds from the previous slides (f = 100 mm; they scale as f<sup>¼</sup>) · Edmund Optics, “Lens Geometry Performance Comparison”; Smith, Modern Optical Engineering</p>
+<div style="position:absolute; left:96px; top:36px; width:1588px; height:10px; display:flex; gap:8px"><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#2B6CB0"></div><div style="flex:1; height:10px; border-radius:5px; background:#D9822B"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div><div style="flex:1; height:10px; border-radius:5px; background:#DDD8CC"></div></div>
+<p style="position:absolute; left:1700px; top:26px; width:124px; font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.2; text-align:right; white-space:nowrap; color:#5F6875">4 / 6</p>
+<aside>Putting the last three slides together as a decision table. At a single wavelength and slower than about f/10 a plano-convex singlet is diffraction limited on axis and nothing more is needed. Between f/10 and about f/4, or when two wavelengths share the lens, use a cemented achromat. Faster than f/4, spherical aberration beats a cemented doublet too, and you need an asphere or an air-spaced design. Fibre collimation is a special case of a fast beam with a tiny field, which is what moulded aspheres and packaged collimators are made for. As soon as you image a field rather than a single point, the off-axis aberrations appear and a single element or doublet is no longer enough. Cemented doublets are not suitable for high power or ultraviolet light. And mirrors remain the choice for very broad bands. Whatever you pick, check four things: that the antireflection coating covers your wavelength, that the clear aperture is at least pi times the beam radius, that you use the lens at the conjugates it was designed for, and, when it matters, load the vendor's Zemax file and look at it at your wavelength.</aside>
+</section>
