@@ -120,8 +120,16 @@ H_LABEL = re.compile(r'(white-space: pre; overflow-wrap: normal; text-align: rig
 H_ROW = re.compile(r'<div data-node-path="1\.(\d)" style="([^"]*)">')
 
 
+def html_unlink(s):
+    """Remove links added by an earlier run, so a linked copy can be relinked."""
+    s = re.sub(r'<a href="#\d+"[^>]*style="position:absolute; inset:0;[^"]*"></a>', "", s)
+    s = re.sub(r'(<div data-node-path="1\.\d" style="[^"]*?) position: relative;">', r'\1">', s)
+    s = re.sub(r'<a href="#\d+" title="Back to the section start"[^>]*>(\d+ / \d+)</a>', r"\1", s)
+    return s
+
+
 def html_links(src, dst):
-    s = open(src, encoding="utf-8").read()
+    s = html_unlink(open(src, encoding="utf-8").read())
     parts = H_SECTION.split(s)
     head, slides = parts[0], parts[1:]
     if not slides:

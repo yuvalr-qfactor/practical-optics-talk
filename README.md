@@ -6,7 +6,7 @@ Slide deck "Practical Optics for Physicists"
 | Path | What |
 |---|---|
 | `deck/project/` | Deck source from the artifact: `deck.json` (order, sections) and one HTML file per slide |
-| `exports/` | Raw exports from the Slides viewer (Share › Export: PowerPoint and HTML), one `.pptx` and one `.html` |
+| `exports/` | Exports from the Slides viewer (Share › Export: PowerPoint and HTML), one `.pptx` and one `.html`; a copy that already has links is fine, the script relinks it |
 | `Practical_Optics_for_Physicists_links.pptx` / `.html` | The same exports with section links added (written by the Action) |
 | `tools/talk_export_links.py` | Adds the links |
 | `tools/test_talk_export_links.py` | Checks the script on synthetic exports built from `deck/` |
