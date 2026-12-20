@@ -10,6 +10,8 @@ Slide deck "Practical Optics for Physicists"
 | `Practical_Optics_for_Physicists_links.pptx` / `.html` | The same exports with section links added (written by the Action) |
 | `tools/talk_export_links.py` | Adds the links |
 | `tools/test_talk_export_links.py` | Checks the script on synthetic exports built from `deck/` |
+| `tools/build_toc.py` | Rewrites the progress bars, "k / n" labels and section lists on the slides from `deck.json` |
+| `tools/test_build_toc.py` | Checks it after a simulated reorder |
 
 ## Section links
 
@@ -32,6 +34,22 @@ On every update of `main` the Action publishes the linked copies on GitHub Pages
 
 Add `#N` to the deck address to open slide N (e.g. `…/practical-optics-talk/#38`).
 Pages must be enabled once: Settings › Pages › Source: **GitHub Actions**.
+
+## Editing slides
+
+Edit in the claude.ai deck: small changes in the Slides editor, bigger ones by asking Claude.
+Changing text or figures within existing slides needs nothing more.
+
+After adding, removing or moving slides or sections, the bars, labels and section lists
+must be rebuilt, or they and the export links will be wrong. Ask Claude to "rebuild the TOC";
+it then:
+
+1. copies the deck's `project/` files from the artifact into `deck/project/`;
+2. runs `python tools/build_toc.py` (prints the slides it changed);
+3. publishes those slides back to the artifact and commits `deck/`.
+
+Part names come from the Plan slide: to rename a part, edit it there, then rebuild.
+A new section needs its header slide made from an existing one (the script fills in the list).
 
 ## Updating
 

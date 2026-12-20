@@ -23,8 +23,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install python-pptx==1.0.2
-      - name: Test the link script
-        run: python tools/test_talk_export_links.py
+      - name: Test the scripts
+        run: |
+          python tools/test_talk_export_links.py
+          python tools/test_build_toc.py
       - name: Link the exports
         run: |
           shopt -s nullglob
