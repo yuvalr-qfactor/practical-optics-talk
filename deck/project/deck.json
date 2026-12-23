@@ -31,6 +31,7 @@
     "wavefront",
     "seidel",
     "seidel-scaling",
+    "seidel-scaling-d",
     "seidel-spherical",
     "sph-orient",
     "singlet-limit",
@@ -97,7 +98,7 @@
       "start": "e4a1a439"
     },
     "s2": {
-      "description": "Aberrations: wavefront error, the five Seidel terms and how each scales with focal length, NA and field, then one per slide with the effect of lens orientation on spherical aberration and the f-number limit of a singlet, what controls each, chromatic aberration, and a catalogue lens pair that focuses 780 and 1064 nm together.",
+      "description": "Aberrations: wavefront error, the five Seidel terms and how each scales with focal length, NA, beam diameter and field, then one per slide with the effect of lens orientation on spherical aberration and the f-number limit of a singlet, what controls each, chromatic aberration, and a catalogue lens pair that focuses 780 and 1064 nm together.",
       "start": "sec-aberrations"
     },
     "s3": {

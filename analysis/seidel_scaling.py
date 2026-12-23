@@ -13,6 +13,9 @@ Prints each coefficient in waves for a base case and the ratios when NA, f or
 the field angle is doubled, next to the third-order prediction
 W ∝ f · NA^l · θ^k (l = power of ρ, k = power of the field).
 
+Also prints the ratio for doubling f at a fixed beam diameter d = 2 f NA,
+predicted W ∝ d^l · θ^k / f^(l-1).
+
 Run: python3 analysis/seidel_scaling.py
 """
 import numpy as np
@@ -118,3 +121,9 @@ if __name__ == "__main__":
             row += f" {res[case][name] / b:12.2f} {pred:5d} |"
         print(row)
     print("fit residual rms (waves):", {k: round(v["fit_rms"], 5) for k, v in res.items()})
+
+    # the same in beam diameter d = 2 f NA: W ∝ d^l θ^k / f^(l-1); f doubled at fixed d halves NA
+    fd = fit(f=200.0, na=0.025, theta=base["theta"])
+    print("\nfixed beam diameter d = 10 mm: f x2 (f = 200 mm, NA 0.025)")
+    for name, (l, k) in TERMS.items():
+        print(f"{name:6} traced {fd[name] / res['base'][name]:7.3f}   predicted 2^(1-{l}) = {2.0 ** (1 - l):.3f}")
