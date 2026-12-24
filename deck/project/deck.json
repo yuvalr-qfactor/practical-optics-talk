@@ -39,6 +39,8 @@
     "orientation",
     "balance-k",
     "balance-ex",
+    "balance-ex2",
+    "balance-ex3",
     "seidel-coma",
     "seidel-astig",
     "seidel-fieldcurv",
