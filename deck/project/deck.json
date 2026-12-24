@@ -29,6 +29,7 @@
     "two-lens-sa",
     "tele-sa",
     "sec-aberrations",
+    "sin-expansion",
     "wavefront",
     "seidel",
     "seidel-scaling",
@@ -99,7 +100,7 @@
       "start": "e4a1a439"
     },
     "s2": {
-      "description": "Aberrations: wavefront error, the five Seidel terms and how each scales with focal length, NA, beam diameter and field; spherical aberration with lens orientation, the singlet f-number limit, singlet or doublet, and aberration balancing with catalogue singlets; coma, astigmatism, field curvature, distortion, what controls each, chromatic aberration, and a lens decision table.",
+      "description": "Aberrations: where they come from (the sin θ expansion), wavefront error, the five Seidel terms and how each scales with focal length, NA, beam diameter and field; spherical aberration with lens orientation, the singlet f-number limit, singlet or doublet, and aberration balancing with catalogue singlets; coma, astigmatism, field curvature, distortion, what controls each, chromatic aberration, and a lens decision table.",
       "start": "sec-aberrations"
     },
     "s3": {
