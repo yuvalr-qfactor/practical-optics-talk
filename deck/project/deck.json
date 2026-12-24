@@ -23,6 +23,7 @@
     "e4a1a439",
     "pupil-field",
     "pupil-positions",
+    "bigger-lens",
     "fourf",
     "two-lens",
     "two-lens-sa",
@@ -35,6 +36,10 @@
     "seidel-spherical",
     "sph-orient",
     "singlet-limit",
+    "collimate",
+    "orientation",
+    "balance-k",
+    "balance-ex",
     "seidel-coma",
     "seidel-astig",
     "seidel-fieldcurv",
@@ -42,6 +47,7 @@
     "seidel-knobs",
     "chromatic",
     "achro-ots",
+    "lens-choice",
     "6b6d2a04",
     "airy",
     "strehl",
@@ -51,40 +57,35 @@
     "mtf",
     "mtf-psf",
     "diff-limited",
+    "sec-measuring",
+    "meas-wavefront",
+    "shear-plate",
+    "meas-psf",
+    "meas-mtf",
+    "handling",
+    "mounting",
     "3f51fc86",
     "two-pictures",
     "gauss-beam",
     "gauss-lens",
     "gauss-recipes",
+    "gauss-collimate",
     "gauss-trunc",
+    "gauss-fill",
     "fib-sec",
     "fib-two",
     "fib-na",
     "fib-sm",
     "fib-bpm",
     "fib-which",
-    "sec-lenses",
-    "collimate",
-    "orientation",
-    "lens-choice",
-    "handling",
-    "mounting",
+    "example",
+    "questions",
     "sec-design",
     "zemax-plots",
     "fans",
     "dash",
     "dash-same",
     "zemax-check",
-    "sec-measuring",
-    "meas-wavefront",
-    "shear-plate",
-    "meas-psf",
-    "meas-mtf",
-    "sec-wrapup",
-    "example",
-    "takeaways",
-    "cheatsheet",
-    "questions",
     "refs-1",
     "refs-2"
   ],
@@ -94,11 +95,11 @@
       "start": "cover"
     },
     "s1": {
-      "description": "Rays and ideal lenses: stop, pupil and field, chief and marginal rays, special pupil positions, the 4f system with a Fourier-plane stop, two lenses combined, and a telephoto pair that cancels spherical aberration.",
+      "description": "Rays and ideal lenses: stop, pupil and field, chief and marginal rays, special pupil positions, what a bigger lens cannot buy (NA ratio and source size), the 4f system with a Fourier-plane stop, two lenses combined, and a telephoto pair that cancels spherical aberration.",
       "start": "e4a1a439"
     },
     "s2": {
-      "description": "Aberrations: wavefront error, the five Seidel terms and how each scales with focal length, NA, beam diameter and field, then one per slide with the effect of lens orientation on spherical aberration and the f-number limit of a singlet, what controls each, chromatic aberration, and a catalogue lens pair that focuses 780 and 1064 nm together.",
+      "description": "Aberrations: wavefront error, the five Seidel terms and how each scales with focal length, NA, beam diameter and field; spherical aberration with lens orientation, the singlet f-number limit, singlet or doublet, and aberration balancing with catalogue singlets; coma, astigmatism, field curvature, distortion, what controls each, chromatic aberration, and a lens decision table.",
       "start": "sec-aberrations"
     },
     "s3": {
@@ -106,27 +107,19 @@
       "start": "6b6d2a04"
     },
     "s4": {
-      "description": "Gaussian beams: ray imaging versus beam propagation, what a lens does to a waist, recipes and truncation.",
+      "description": "Gaussian beams: ray imaging versus beam propagation, the three numbers with depth of focus and M², what a lens does to a waist, recipes including spatial filtering, optimum collimation over a distance, aperture sizing for relays, and how full to fill the focusing lens.",
       "start": "3f51fc86"
     },
-    "s5": {
-      "description": "Lenses in practice: singlet or doublet, orientation, a decision table, handling and mounting.",
-      "start": "sec-lenses"
-    },
     "s6": {
-      "description": "Reading a design: the plots in a report, ray and OPD fans, one lens in several views, and what to check.",
+      "description": "Reading a design (if time): the plots in a report, ray and OPD fans, one lens in several views, what to check, and the references.",
       "start": "sec-design"
     },
     "s7": {
-      "description": "Measuring: wavefront, shear plate, PSF and MTF on the bench.",
+      "description": "Measuring and handling: wavefront, shear plate, PSF and MTF on the bench, then handling, cleaning and mounting.",
       "start": "sec-measuring"
     },
-    "s8": {
-      "description": "Worked example, takeaways, cheat sheet and references.",
-      "start": "sec-wrapup"
-    },
     "s9": {
-      "description": "Fibres: numerical aperture and mode field diameter of single-mode fibres, a simulation of coupling a mismatched spot, and which number to use for what.",
+      "description": "Fibres: numerical aperture and mode field diameter of single-mode fibres, a simulation of coupling a mismatched spot, which number to use for what, a worked example from a fibre to a focus, and questions.",
       "start": "fib-sec"
     }
   },
